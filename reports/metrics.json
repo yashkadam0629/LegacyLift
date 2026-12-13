@@ -1,0 +1,32 @@
+{
+  "with_repair": {
+    "databases": 30,
+    "rows": 45000,
+    "type_accuracy": 1.0,
+    "fk_precision": 1.0,
+    "fk_recall": 1.0,
+    "pk_correct_share": 1,
+    "valid_rows_migrated_share": 1.0,
+    "orphans_caught": "368/368",
+    "orders_blocked_by_rejected_customer": 0,
+    "money_total_exact_share": 1,
+    "items_exact_share": 1,
+    "all_checks_passed_share": 1,
+    "mean_repairs": 2
+  },
+  "no_repair": {
+    "databases": 30,
+    "rows": 45000,
+    "type_accuracy": 1.0,
+    "fk_precision": 1.0,
+    "fk_recall": 1.0,
+    "pk_correct_share": 1,
+    "valid_rows_migrated_share": 0.8848,
+    "orphans_caught": "368/368",
+    "orders_blocked_by_rejected_customer": 2075,
+    "money_total_exact_share": 0,
+    "items_exact_share": 0,
+    "all_checks_passed_share": 1,
+    "mean_repairs": 0
+  }
+}

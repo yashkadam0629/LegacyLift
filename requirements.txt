@@ -1,0 +1,3 @@
+pytest>=8
+pglast>=7  # optional: checks generated DDL with the real PostgreSQL parser
+boto3>=1.34  # optional: only for the Bedrock tool loop in legacylift/llm.py
